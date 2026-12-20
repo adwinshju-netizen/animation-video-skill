@@ -1,0 +1,89 @@
+EXAMPLE PACK — full worked example
+Topic: "Raathri 2 manikku vanna missed call" (horror cliffhanger)
+
+1. TITLE + HOOK
+Title: The 2:00 AM Missed Call — Part 1
+Hook (0-3s): "Raathri 2 mani. Phone adichu. Number... ENTE thanne!"
+Visual: dark room, phone screen glowing, boy frozen staring at it.
+
+2. SCRIPT (Malayalam voice, 45s)
+0-3s:   രാത്രി രണ്ട് മണി. ഫോൺ അടിച്ചു. നമ്പർ... എന്റേത് തന്നെ!
+3-12s:  ഉറക്കത്തിൽ നിന്ന് ഞെട്ടി എഴുന്നേറ്റു. സ്ക്രീനിൽ എന്റെ
+        പേര്. എന്റെ നമ്പർ. പക്ഷേ ഫോൺ എന്റെ കയ്യിൽ തന്നെയാണ്.
+12-25s: വിറയ്ക്കുന്ന കൈകൊണ്ട് ഞാൻ കോൾ എടുത്തു.
+        അപ്പുറത്ത്... എന്റെ തന്നെ ശബ്ദം.
+25-38s: "വാതിൽ തുറക്കരുത്. അവൻ പുറത്ത് നിൽക്കുന്നുണ്ട്."
+        അപ്പോഴാണ് വാതിലിൽ മുട്ട് കേട്ടത്.
+38-45s: ഞാൻ ശ്വാസം പിടിച്ചു നിന്നു. വീണ്ടും മുട്ട്.
+        ഇത്തവണ... എന്റെ പേര് വിളിച്ച്. Part 2 വരും.
+
+3. CHARACTER SHEET (paste in every prompt, never change)
+Arun, 24, Malayali boy, messy black hair, light brown skin,
+dark green t-shirt, black track pants, thin silver chain.
+Room: small Kerala bedroom, blue wall, wooden door, ceiling fan.
+
+4. STYLE
+Bean-head 2D character in inked 3D world, dark blue night
+lighting, phone-screen glow, cinematic shadows, vertical 9:16.
+
+5. SCENE LIST
+1 | 0-3s   | Phone glows in dark, Arun wakes | hook line |
+  fast push-in | phone vibration + ringtone
+2 | 3-12s  | Close-up: screen shows his own name/number |
+  lines 2 | slow zoom to face | heartbeat
+3 | 12-25s | Trembling hand answers, eyes wide | lines 3 |
+  orbit slowly | silence, then whisper
+4 | 25-38s | Door in background, knock shakes it | lines 4 |
+  whip pan to door | knock x2, fan creak
+5 | 38-45s | Arun frozen, door handle moves slowly |
+  lines 5 | extreme close-up handle | knock + name whisper,
+  cut to black, end card "Part 2 varum..."
+
+6. PER-SCENE PROMPTS (scene 1 shown; same pattern all scenes)
+IMAGE: "Bean-head 2D animated character in inked 3D world,
+Arun, 24, Malayali boy, messy black hair, light brown skin,
+dark green t-shirt, black track pants, thin silver chain,
+waking up in a small Kerala bedroom, blue wall, wooden door,
+dark night, glowing phone screen lighting his shocked face,
+cinematic shadows, vertical 9:16"
+VIDEO: "Arun jerks awake, grabs the glowing phone, stares at
+the screen in shock, camera fast push-in to his face,
+phone light flickers, horror mood, 3 seconds"
+NEGATIVE: extra fingers, distorted face, changing outfit,
+text, watermark, blurry, bright daylight
+
+7. VOICE SCRIPT (ElevenLabs Vijayesh, paste as-is)
+രാത്രി രണ്ട് മണി... ഫോൺ അടിച്ചു. നമ്പർ... എന്റേത് തന്നെ!
+ഉറക്കത്തിൽ നിന്ന് ഞെട്ടി എഴുന്നേറ്റു. സ്ക്രീനിൽ എന്റെ പേര്.
+എന്റെ നമ്പർ. പക്ഷേ ഫോൺ എന്റെ കയ്യിൽ തന്നെയാണ്.
+വിറയ്ക്കുന്ന കൈകൊണ്ട് ഞാൻ കോൾ എടുത്തു. അപ്പുറത്ത്...
+എന്റെ തന്നെ ശബ്ദം. "വാതിൽ തുറക്കരുത്. അവൻ പുറത്ത്
+നിൽക്കുന്നുണ്ട്." അപ്പോഴാണ് വാതിലിൽ മുട്ട് കേട്ടത്.
+ഞാൻ ശ്വാസം പിടിച്ചു നിന്നു. വീണ്ടും മുട്ട്. ഇത്തവണ...
+എന്റെ പേര് വിളിച്ച്.
+
+8. CAPTIONS (Malayalam, keyword highlighted)
+0-3s:   രാത്രി *2 മണി*. ഫോൺ അടിച്ചു!
+3-12s:  സ്ക്രീനിൽ *എന്റെ നമ്പർ* തന്നെ
+12-25s: അപ്പുറത്ത് *എന്റെ ശബ്ദം*
+25-38s: "വാതിൽ *തുറക്കരുത്*"
+38-45s: അവൻ *പുറത്ത്* നിൽക്കുന്നുണ്ട്... Part 2
+
+9. MUSIC + SFX
+Music: dark ambient drone, very low, rises at 25s.
+SFX: ringtone, heartbeat 12s, knock x2 at 32s, whisper 42s,
+hard cut to silence at end card.
+
+10. THUMBNAIL
+Image: Arun shocked face lit by phone, door behind him.
+Text: "2 AM CALL!" (big white, red outline)
+
+11. POSTING PACK
+Caption: Raathri 2 manikku ente numberil ninnu thanne call
+vannal nee edukkuvo? 😨 Part 2 nale varum...
+Hashtags: #malayalamstory #horrorreel #cliffhanger
+#malayalamreels #keralacreator #animationstory #storyreel
+#malayalam #reelsinstagram #scarystory #part1 #mystery
+#kerala #malayali #viralreels
+Pinned comment: Nee aayirunnenkil vathil thurakkumo? 🚪
+Story text: Part 2 nale 7 PM. Guess cheyyu aaraanu purathu?
